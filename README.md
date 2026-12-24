@@ -43,6 +43,7 @@ Artefacts scored per image: malicious process and parent, command lines, network
 - `scripts/run_volatility_battery.sh` — shell wrapper for the same battery.
 - `data/experiment_register.csv` — the 54 planned images, pre-filled (no data yet).
 - `data/artefact_scoring.csv` — artefact scoring template per image.
+- `kali/` — Kali Linux analysis experiments: setup, image verification, Volatility 3 battery runner, scoring and YARA triage.
 - `results/` — results tables and charts will go here once experiments are run.
 - `poster/` — notes on the A1 dissertation poster that links here by QR code.
 
