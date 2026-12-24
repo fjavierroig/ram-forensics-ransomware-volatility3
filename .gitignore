@@ -1,0 +1,15 @@
+# Memory images contain live malware: never commit them
+*.raw
+*.mem
+*.vmem
+*.dmp
+*.img
+images/
+captures/
+samples/
+malware/
+# Local outputs and secrets
+outputs/
+.env
+__pycache__/
+*.pyc
